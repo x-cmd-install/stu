@@ -14,13 +14,13 @@ x install stu
 
 ## Code insight
 
-Total: **15,178** lines of code across **55** files in the top 5 languages.
+Total: **15,902** lines of code across **60** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 14,201 | 160 | 1,746 | 44 |
+| Rust | 14,909 | 167 | 1,800 | 48 |
 | Go | 687 | 4 | 85 | 3 |
-| Toml | 233 | 2 | 21 | 6 |
+| Toml | 249 | 2 | 23 | 7 |
 | Makefile | 47 | 3 | 10 | 1 |
 | Html | 10 | 0 | 0 | 1 |
 
@@ -33,27 +33,27 @@ Total: **15,178** lines of code across **55** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.0` (2026-11-25)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-02
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 928 · **Forks**: 34 · **Open issues**: 58 · **Contributors**: 9
+- **Stars**: 929 · **Forks**: 34 · **Open issues**: 58 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 61 · **Open PRs**: 0 · **Closed issues**: 44 · **Open issues**: 14 · **Commits**: 1029
+- **Releases**: 29 · **Merged PRs**: 64 · **Open PRs**: 0 · **Closed issues**: 45 · **Open issues**: 13 · **Commits**: 1065
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 15 | 0 | 1 | 0 | 83 |
-| last60d | 2026-10-02 | 1 | 16 | 0 | 1 | 0 | 85 |
-| 90d | 2026-09-02 | 1 | 16 | 0 | 1 | 0 | 85 |
-| last180d | 2026-06-04 | 1 | 16 | 0 | 1 | 2 | 85 |
-| 360d | 2025-12-06 | 2 | 24 | 0 | 6 | 6 | 135 |
-| last720d | 2024-12-11 | 10 | 45 | 0 | 20 | 12 | 450 |
+| 30d | 2026-11-02 | 1 | 18 | 0 | 1 | 0 | 116 |
+| last60d | 2026-10-03 | 1 | 19 | 0 | 1 | 0 | 118 |
+| 90d | 2026-09-03 | 1 | 19 | 0 | 1 | 0 | 118 |
+| last180d | 2026-06-05 | 1 | 19 | 0 | 1 | 2 | 118 |
+| 360d | 2025-12-07 | 2 | 27 | 0 | 7 | 5 | 168 |
+| last720d | 2024-12-12 | 10 | 48 | 0 | 21 | 11 | 486 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for stu lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:59:07Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:45:27Z._
