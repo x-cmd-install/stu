@@ -1,3 +1,14 @@
+- repo: nix_unstable
+  srcname: stu
+  visiblename: stu
+  version: 0.7.6
+  origversion: null
+  status: outdated
+  summary: Terminal file explorer for S3 buckets
+  maintainers:
+    - andreas+nixpkgs@zweili.ch
+  licenses:
+    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: stu
@@ -116,9 +127,9 @@
   srcname: net/stu
   binname: stu
   visiblename: net/stu
-  version: 0.7.6
+  version: 0.8.0
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI explorer for Amazon S3 and compatible object storage
   maintainers:
     - longros@freebsd.org
@@ -127,9 +138,9 @@
 - repo: homebrew
   srcname: stu
   visiblename: stu
-  version: 0.7.6
+  version: 0.8.0
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI explorer application for Amazon S3 (AWS S3)
 - repo: homebrew
   srcname: stu
@@ -182,7 +193,7 @@
     - andreas+nixpkgs@zweili.ch
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: stu
   visiblename: stu
   version: 0.7.6
