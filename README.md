@@ -38,7 +38,7 @@ Total: **15,902** lines of code across **60** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 931 · **Forks**: 34 · **Open issues**: 58 · **Contributors**: 9
+- **Stars**: 931 · **Forks**: 35 · **Open issues**: 58 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **15,902** lines of code across **60** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 18 | 0 | 1 | 0 | 116 |
-| last60d | 2026-10-11 | 1 | 19 | 0 | 1 | 0 | 118 |
-| 90d | 2026-09-11 | 1 | 19 | 0 | 1 | 0 | 118 |
-| last180d | 2026-06-13 | 1 | 19 | 0 | 1 | 2 | 118 |
-| 360d | 2025-12-15 | 2 | 27 | 0 | 7 | 5 | 167 |
-| last720d | 2024-12-20 | 10 | 48 | 0 | 21 | 11 | 481 |
+| 30d | 2026-11-11 | 1 | 18 | 0 | 1 | 0 | 116 |
+| last60d | 2026-10-12 | 1 | 19 | 0 | 1 | 0 | 118 |
+| 90d | 2026-09-12 | 1 | 19 | 0 | 1 | 0 | 118 |
+| last180d | 2026-06-14 | 1 | 19 | 0 | 1 | 2 | 118 |
+| 360d | 2025-12-16 | 2 | 27 | 0 | 7 | 5 | 167 |
+| last720d | 2024-12-21 | 10 | 48 | 0 | 21 | 11 | 474 |
 
 ## Release assets
 
@@ -66,6 +66,16 @@ Total: **15,902** lines of code across **60** files in the top 5 languages.
 | [stu-0.8.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/stu/releases/download/v0.8.0/stu-0.8.0-x86_64-unknown-linux-gnu.tar.gz) | 8.5 MiB | `native/linux/x64/glibc` |
 | [stu-0.8.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/lusingander/stu/releases/download/v0.8.0/stu-0.8.0-x86_64-unknown-linux-musl.tar.gz) | 8.6 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **20** distros on [repology.org](https://repology.org/project/stu). **3** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.8.0` | ✅ latest |
+| Nix unstable | `0.7.6` | ⚠️ outdated |
+| Alpine edge | `0.7.6` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for stu lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `stu` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -75,4 +85,4 @@ Install metadata for stu lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:39:10Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:47:40Z._
