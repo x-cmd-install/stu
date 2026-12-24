@@ -48,12 +48,12 @@ Total: **15,902** lines of code across **60** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 9 | 1 | 1 | 0 | 46 |
-| last60d | 2026-10-24 | 1 | 19 | 1 | 1 | 0 | 118 |
-| 90d | 2026-09-24 | 1 | 19 | 1 | 1 | 0 | 118 |
-| last180d | 2026-06-26 | 1 | 19 | 1 | 1 | 1 | 118 |
-| 360d | 2025-12-28 | 2 | 26 | 1 | 7 | 5 | 156 |
-| last720d | 2025-01-02 | 10 | 48 | 1 | 21 | 11 | 464 |
+| 30d | 2026-11-24 | 1 | 8 | 1 | 1 | 0 | 46 |
+| last60d | 2026-10-25 | 1 | 19 | 1 | 1 | 0 | 118 |
+| 90d | 2026-09-25 | 1 | 19 | 1 | 1 | 0 | 118 |
+| last180d | 2026-06-27 | 1 | 19 | 1 | 1 | 1 | 118 |
+| 360d | 2025-12-29 | 2 | 25 | 1 | 7 | 4 | 156 |
+| last720d | 2025-01-03 | 10 | 48 | 1 | 21 | 11 | 464 |
 
 ## Release assets
 
@@ -66,6 +66,16 @@ Total: **15,902** lines of code across **60** files in the top 5 languages.
 | [stu-0.8.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/stu/releases/download/v0.8.0/stu-0.8.0-x86_64-unknown-linux-gnu.tar.gz) | 8.5 MiB | `native/linux/x64/glibc` |
 | [stu-0.8.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/lusingander/stu/releases/download/v0.8.0/stu-0.8.0-x86_64-unknown-linux-musl.tar.gz) | 8.6 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **23** distros on [repology.org](https://repology.org/project/stu). **4** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.8.0` | ✅ latest |
+| Nix unstable | `0.7.6` | ⚠️ outdated |
+| Alpine edge | `0.7.6` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for stu lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `stu` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -75,4 +85,4 @@ Install metadata for stu lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:13:05Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:16:01Z._
