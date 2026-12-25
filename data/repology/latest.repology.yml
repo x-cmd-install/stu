@@ -1,39 +1,3 @@
-- repo: vaur
-  srcname: stu
-  binname: stu
-  visiblename: stu
-  version: 0.7.6
-  origversion: 0.7.6-1
-  status: outdated
-  summary: TUI for AWS S3
-  maintainers:
-    - orhun@aur
-  licenses:
-    - MIT
-- repo: vaur
-  srcname: stu-bin
-  binname: stu-bin
-  visiblename: stu-bin
-  version: 0.8.0
-  origversion: 0.8.0-1
-  status: newest
-  summary: TUI explorer application for Amazon S3 (AWS S3)
-  maintainers:
-    - dominiquini@aur
-  licenses:
-    - MIT
-- repo: vaur
-  srcname: stu-git
-  binname: stu-git
-  visiblename: stu-git
-  version: 2.5.80
-  origversion: 2.5.80-1
-  status: rolling
-  summary: A build automation tool with support for parametrized rules and dynamic dependencies
-  maintainers:
-    - hheinz@aur
-  licenses:
-    - GPL3
 - repo: alpine_3_23
   subrepo: community
   srcname: stu
@@ -97,17 +61,6 @@
   summary: TUI explorer for S3 compatible object stores
   maintainers:
     - matthias@ahouansou.cz
-  licenses:
-    - MIT
-- repo: nix_unstable
-  srcname: stu
-  visiblename: stu
-  version: 0.7.6
-  origversion: null
-  status: outdated
-  summary: Terminal file explorer for S3 buckets
-  maintainers:
-    - andreas+nixpkgs@zweili.ch
   licenses:
     - MIT
 - repo: alpine_3_25
@@ -266,3 +219,50 @@
     - andreas+nixpkgs@zweili.ch
   licenses:
     - MIT
+- repo: nix_unstable
+  srcname: stu
+  visiblename: stu
+  version: 0.7.6
+  origversion: null
+  status: outdated
+  summary: Terminal file explorer for S3 buckets
+  maintainers:
+    - andreas+nixpkgs@zweili.ch
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: stu
+  binname: stu
+  visiblename: stu
+  version: 0.7.6
+  origversion: 0.7.6-1
+  status: outdated
+  summary: TUI for AWS S3
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: stu-bin
+  binname: stu-bin
+  visiblename: stu-bin
+  version: 0.8.0
+  origversion: 0.8.0-1
+  status: newest
+  summary: TUI explorer application for Amazon S3 (AWS S3)
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: stu-git
+  binname: stu-git
+  visiblename: stu-git
+  version: 2.5.80
+  origversion: 2.5.80-1
+  status: rolling
+  summary: A build automation tool with support for parametrized rules and dynamic dependencies
+  maintainers:
+    - hheinz@aur
+  licenses:
+    - GPL3
