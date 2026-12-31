@@ -48,12 +48,12 @@ Total: **15,902** lines of code across **60** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 3 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 1 | 18 | 1 | 1 | 0 | 116 |
-| 90d | 2026-10-01 | 1 | 19 | 1 | 1 | 0 | 118 |
-| last180d | 2026-07-03 | 1 | 19 | 1 | 1 | 0 | 118 |
-| 360d | 2026-01-04 | 2 | 25 | 1 | 7 | 4 | 156 |
-| last720d | 2025-01-09 | 10 | 48 | 1 | 21 | 11 | 463 |
+| 30d | 2026-12-01 | 0 | 3 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 1 | 18 | 1 | 1 | 0 | 116 |
+| 90d | 2026-10-02 | 1 | 19 | 1 | 1 | 0 | 118 |
+| last180d | 2026-07-04 | 1 | 19 | 1 | 1 | 0 | 118 |
+| 360d | 2026-01-05 | 2 | 25 | 1 | 7 | 4 | 156 |
+| last720d | 2025-01-10 | 10 | 48 | 1 | 21 | 11 | 463 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for stu lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:40:52Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:35:49Z._
